@@ -1,0 +1,6 @@
+# Deaths from before tracking started (e.g. counted from Discord history).
+# Lifetime deaths = pre_log_deaths + deaths tracked from the log.
+# Only the first two columns are read; they never count toward per-session or per-hour rates.
+name	pre_log_deaths
+Thorvald	12
+Freyja	3
