@@ -72,3 +72,7 @@ In compose: `docker compose exec valheim-stats /valheim-stats report -db /data/s
     go test ./...
     TZ=America/Halifax go run . replay -db /tmp/x.db < valheim.log
     ./dry-run.sh < valheim.log                      # replay into a temp DB, print posts + report
+
+## License
+
+MIT, see [LICENSE](LICENSE).
